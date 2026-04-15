@@ -16,7 +16,7 @@
 .env
 .env.local
 *.env.*
-.qwen
+.qwen/settings.json
 
 # Editors
 .vscode/
