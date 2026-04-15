@@ -1,0 +1,99 @@
+FLUTTER BUSINESS DIRECTORY APP SPECIFICATION Style: iOS-inspired,
+modern, glassmorphism UI
+
+1.  OVERVIEW This app is a business directory that allows users to
+    browse, search, and view local businesses with essential information
+    such as name, owner, phone, location, and intro video.
+
+2.  DESIGN PHILOSOPHY
+
+-   iOS-inspired UI (clean, minimal, smooth animations)
+-   Glassmorphism (blurred backgrounds, translucent cards)
+-   Soft shadows and rounded corners
+-   Focus on simplicity and readability
+
+3.  COLOR & UI STYLE
+
+-   Background: soft gradients (light or dark mode)
+-   Cards: semi-transparent with blur (BackdropFilter)
+-   Border radius: 16–24px
+-   Subtle borders with low opacity white
+-   Use light glow effects for active elements
+
+4.  CORE FEATURES
+
+4.1 HOME SCREEN - Search bar at top (floating, rounded) - Category
+filters (chips or horizontal scroll) - List of businesses (glass
+cards) - Smooth scrolling with lazy loading
+
+4.2 BUSINESS CARD Each card includes: - Business name - Short
+description - Thumbnail (image or video preview) - Location snippet -
+Tap animation
+
+4.3 BUSINESS DETAIL PAGE - Hero animation from card - Large header
+(image/video) - Business info: - Name - Owner - Phone - Location (map
+preview optional) - Intro video player - Call and navigation buttons -
+Save/favorite button
+
+4.4 SEARCH - Instant search with debounce - Filters (location,
+category) - Recent searches
+
+5.  NAVIGATION
+
+-   Bottom navigation bar (iOS style)
+    -   Home
+    -   Search
+    -   Favorites
+    -   Profile
+-   Smooth transitions (Cupertino style)
+
+6.  ANIMATIONS
+
+-   Hero animations for transitions
+-   Fade + slide transitions
+-   Micro-interactions on tap
+-   Smooth scrolling physics
+
+7.  PERFORMANCE
+
+-   Use pagination (infinite scroll)
+-   Cache images and videos
+-   Optimize API calls
+-   Lazy loading for media
+
+8.  BACKEND INTEGRATION
+
+-   API for business data
+-   Fields:
+    -   id
+    -   name
+    -   owner
+    -   phone
+    -   location
+    -   category
+    -   video_url
+    -   thumbnail_url
+
+9.  STATE MANAGEMENT
+
+-   Recommended: Riverpod or Bloc
+-   Separate UI and business logic
+
+10. RESPONSIVENESS
+
+-   Support different screen sizes
+-   Tablet layout optional
+
+11. DARK MODE
+
+-   Full support required
+-   Adjust glass effects for dark backgrounds
+
+12. FUTURE FEATURES
+
+-   User reviews and ratings
+-   Business claiming
+-   Admin panel
+-   Ads/promotions
+
+END OF SPECIFICATION

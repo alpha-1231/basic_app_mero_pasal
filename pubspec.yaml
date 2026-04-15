@@ -1,0 +1,49 @@
+name: biz_registry_user
+description: Professional business directory app with GitHub sync
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # Network
+  http: ^1.1.0
+  dio: ^5.4.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # Utilities
+  path_provider: ^2.1.5
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  cached_network_image: ^3.3.1
+  url_launcher: ^6.2.5
+  connectivity_plus: ^6.0.5
+  lottie: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/animations/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "lib/assets/icon/icon.png"
+  adaptive_icon_background: "#E8F0FE"
+  adaptive_icon_foreground: "lib/assets/icon/icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true

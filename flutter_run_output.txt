@@ -1,0 +1,237 @@
+Launching lib\main.dart on Infinix X6816C in debug mode...
+Running Gradle task 'assembleDebug'...                          
+
+d:\Contact_Directory\User\basic_app\android>if "Windows_NT" == "Windows_NT" setlocal
+
+d:\Contact_Directory\User\basic_app\android>set DEFAULT_JVM_OPTS= 
+
+d:\Contact_Directory\User\basic_app\android>set DIRNAME=d:\Contact_Directory\User\basic_app\android\ 
+
+d:\Contact_Directory\User\basic_app\android>if "d:\Contact_Directory\User\basic_app\android\" == "" set DIRNAME=. 
+
+d:\Contact_Directory\User\basic_app\android>set APP_BASE_NAME=gradlew 
+
+d:\Contact_Directory\User\basic_app\android>set APP_HOME=d:\Contact_Directory\User\basic_app\android\ 
+
+d:\Contact_Directory\User\basic_app\android>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+d:\Contact_Directory\User\basic_app\android>set JAVA_HOME=D:\AS_DND\jbr 
+
+d:\Contact_Directory\User\basic_app\android>set JAVA_EXE=D:\AS_DND\jbr/bin/java.exe 
+
+d:\Contact_Directory\User\basic_app\android>if exist "D:\AS_DND\jbr/bin/java.exe" goto init 
+
+d:\Contact_Directory\User\basic_app\android>if not "Windows_NT" == "Windows_NT" goto win9xME_args 
+
+d:\Contact_Directory\User\basic_app\android>if "@eval[2+2]" == "4" goto 4NT_args 
+
+d:\Contact_Directory\User\basic_app\android>set CMD_LINE_ARGS= 
+
+d:\Contact_Directory\User\basic_app\android>set _SKIP=2 
+
+d:\Contact_Directory\User\basic_app\android>if "x-q" == "x" goto execute 
+
+d:\Contact_Directory\User\basic_app\android>set CMD_LINE_ARGS=-q -Ptarget-platform=android-arm64 -Ptarget=d:\Contact_Directory\User\basic_app\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZmYzN2JlZjYwMw==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZTRiOGRjYTNmMQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4x -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug 
+
+d:\Contact_Directory\User\basic_app\android>goto execute 
+
+d:\Contact_Directory\User\basic_app\android>set CLASSPATH=d:\Contact_Directory\User\basic_app\android\\gradle\wrapper\gradle-wrapper.jar 
+
+d:\Contact_Directory\User\basic_app\android>"D:\AS_DND\jbr/bin/java.exe"    "-Dorg.gradle.appname=gradlew" -classpath "d:\Contact_Directory\User\basic_app\android\\gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain -q -Ptarget-platform=android-arm64 -Ptarget=d:\Contact_Directory\User\basic_app\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuNA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZmYzN2JlZjYwMw==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049ZTRiOGRjYTNmMQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4x -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug 
+
+d:\Contact_Directory\User\basic_app\android>if "0" == "0" goto mainEnd 
+
+d:\Contact_Directory\User\basic_app\android>if "Windows_NT" == "Windows_NT" endlocal
+Running Gradle task 'assembleDebug'...                             13.2s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...           6.6s
+D/FlutterJNI(26415): Beginning load of flutter...
+D/FlutterJNI(26415): flutter (null) was loaded normally!
+I/flutter (26415): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+D/FlutterRenderer(26415): Width is zero. 0,0
+D/FlutterRenderer(26415): Width is zero. 0,0
+D/FlutterRenderer(26415): Width is zero. 0,0
+D/FlutterJNI(26415): Sending viewport metrics to the engine.
+Syncing files to device Infinix X6816C...                           70ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Infinix X6816C is available at: http://127.0.0.1:57277/hXJSn0CvlAA=/
+The Flutter DevTools debugger and profiler on Infinix X6816C is available at: http://127.0.0.1:57277/hXJSn0CvlAA=/devtools/?uri=ws://127.0.0.1:57277/hXJSn0CvlAA=/ws
+I/Choreographer(26415): Skipped 158 frames!  The application may be doing too much work on its main thread.
+I/gralloc4(26415): register: id=23600002352
+D/FlutterJNI(26415): Sending viewport metrics to the engine.
+I/flutter (26415): Downloading database from: https://raw.githubusercontent.com/alpha-1231/contact_business/main/database_backup.db
+I/flutter (26415): Database downloaded successfully: 65536 bytes
+
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during performLayout():
+RenderFlex children have non-zero flex but incoming width constraints are unbounded.
+When a row is in a parent that does not provide a finite width constraint, for example if it is in a
+horizontal scrollable, it will try to shrink-wrap its children along the horizontal axis. Setting a
+flex on a child (e.g. using Expanded) indicates that the child is to expand to fill the remaining
+space in the horizontal direction.
+These two directives are mutually exclusive. If a parent is to shrink-wrap its child, the child
+cannot simultaneously expand to fit its parent.
+Consider setting mainAxisSize to MainAxisSize.min and using FlexFit.loose fits for the flexible
+children (using Flexible rather than Expanded). This will allow the flexible children to size
+themselves to less than the infinite remaining space they would otherwise be forced to take, and
+then will cause the RenderFlex to shrink-wrap the children rather than expanding to fit the maximum
+constraints provided by the parent.
+If this message did not help you determine the problem, consider using debugDumpRenderTree():
+  https://flutter.dev/to/debug-render-layer
+  https://api.flutter.dev/flutter/rendering/debugDumpRenderTree.html
+The affected RenderFlex is:
+  RenderFlex#fab34 relayoutBoundary=up14 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE(creator: Row ← Padding ← _SingleChildViewport ← IgnorePointer-[GlobalKey#d29d8] ← Semantics ← Listener ← _GestureSemantics ← RawGestureDetector-[LabeledGlobalKey<RawGestureDetectorState>#90999] ← Listener ← _ScrollableScope ← _ScrollSemantics-[GlobalKey#d568f] ← NotificationListener<ScrollMetricsNotification> ← ⋯, parentData: offset=Offset(0.0, 0.0) (can use size), constraints: BoxConstraints(0.0<=w<=Infinity, h=40.0), size: MISSING, direction: horizontal, mainAxisAlignment: start, mainAxisSize: max, crossAxisAlignment: center, textDirection: ltr, verticalDirection: down, spacing: 0.0)
+The creator information is set to:
+  Row ← Padding ← _SingleChildViewport ← IgnorePointer-[GlobalKey#d29d8] ← Semantics ← Listener ←
+  _GestureSemantics ← RawGestureDetector-[LabeledGlobalKey<RawGestureDetectorState>#90999] ←
+  Listener ← _ScrollableScope ← _ScrollSemantics-[GlobalKey#d568f] ←
+  NotificationListener<ScrollMetricsNotification> ← ⋯
+The nearest ancestor providing an unbounded width constraint is: _RenderSingleChildViewport#edb3a relayoutBoundary=up12 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE:
+  needs compositing
+  creator: _SingleChildViewport ← IgnorePointer-[GlobalKey#d29d8] ← Semantics ← Listener ←
+    _GestureSemantics ← RawGestureDetector-[LabeledGlobalKey<RawGestureDetectorState>#90999] ←
+    Listener ← _ScrollableScope ← _ScrollSemantics-[GlobalKey#d568f] ←
+    NotificationListener<ScrollMetricsNotification> ← CustomPaint ← ImageFiltered ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(0.0<=w<=423.5, h=40.0)
+  size: MISSING
+  offset: Offset(-0.0, 0.0)
+See also: https://flutter.dev/unbounded-constraints
+If none of the above helps enough to fix this problem, please don't hesitate to file a bug:
+  https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+
+The relevant error-causing widget was:
+  Row Row:file:///d:/Contact_Directory/User/basic_app/lib/screens/home_screens.dart:383:22
+
+When the exception was thrown, this was the stack:
+#0      RenderFlex.performLayout.<anonymous closure> (package:flutter/src/rendering/flex.dart:1324:9)
+#1      RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1327:6)
+#2      RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#3      RenderPadding.performLayout (package:flutter/src/rendering/shifted_box.dart:262:12)
+#4      RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#5      _RenderSingleChildViewport.performLayout (package:flutter/src/widgets/single_child_scroll_view.dart:502:14)
+#6      RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#7      RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#8      RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#9      RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#10     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#11     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#12     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#13     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#14     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#15     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#16     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#17     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#18     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#19     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#20     RenderCustomPaint.performLayout (package:flutter/src/rendering/custom_paint.dart:574:11)
+#21     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#22     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#23     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#24     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#25     _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#26     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#27     RenderConstrainedBox.performLayout (package:flutter/src/rendering/proxy_box.dart:296:14)
+#28     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#29     ChildLayoutHelper.layoutChild (package:flutter/src/rendering/layout_helper.dart:62:11)
+#30     RenderFlex._computeSizes (package:flutter/src/rendering/flex.dart:1237:28)
+#31     RenderFlex.performLayout (package:flutter/src/rendering/flex.dart:1329:32)
+#32     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#33     MultiChildLayoutDelegate.layoutChild (package:flutter/src/rendering/custom_layout.dart:180:12)
+#34     _ScaffoldLayout.performLayout (package:flutter/src/material/scaffold.dart:1113:7)
+#35     MultiChildLayoutDelegate._callPerformLayout (package:flutter/src/rendering/custom_layout.dart:246:7)
+#36     RenderCustomMultiChildLayoutBox.performLayout (package:flutter/src/rendering/custom_layout.dart:417:14)
+#37     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#38     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#39     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#40     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#41     _RenderCustomClip.performLayout (package:flutter/src/rendering/proxy_box.dart:1549:11)
+#42     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#43     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#44     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#45     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#46     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#47     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#48     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#49     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#50     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#51     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#52     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#53     RenderOffstage.performLayout (package:flutter/src/rendering/proxy_box.dart:3921:14)
+#54     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#55     RenderProxyBoxMixin.performLayout (package:flutter/src/rendering/proxy_box.dart:118:18)
+#56     RenderObject.layout (package:flutter/src/rendering/object.dart:2768:7)
+#57     _RenderTheaterMixin.layoutChild (package:flutter/src/widgets/overlay.dart:1084:13)
+#58     _RenderTheater.performLayout (package:flutter/src/widgets/overlay.dart:1429:9)
+#59     RenderObject._layoutWithoutResize (package:flutter/src/rendering/object.dart:2616:7)
+#60     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1174:18)
+#61     PipelineOwner.flushLayout (package:flutter/src/rendering/object.dart:1187:15)
+#62     RendererBinding.drawFrame (package:flutter/src/rendering/binding.dart:629:23)
+#63     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1304:13)
+#64     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#65     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1430:15)
+#66     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1345:9)
+#67     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1198:5)
+#68     _invoke (dart:ui/hooks.dart:356:13)
+#69     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:444:5)
+#70     _drawFrame (dart:ui/hooks.dart:328:31)
+
+The following RenderObject was being processed when the exception was fired: RenderFlex#fab34 relayoutBoundary=up14 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE:
+  creator: Row ← Padding ← _SingleChildViewport ← IgnorePointer-[GlobalKey#d29d8] ← Semantics ←
+    Listener ← _GestureSemantics ←
+    RawGestureDetector-[LabeledGlobalKey<RawGestureDetectorState>#90999] ← Listener ← _ScrollableScope
+    ← _ScrollSemantics-[GlobalKey#d568f] ← NotificationListener<ScrollMetricsNotification> ← ⋯
+  parentData: offset=Offset(0.0, 0.0) (can use size)
+  constraints: BoxConstraints(0.0<=w<=Infinity, h=40.0)
+  size: MISSING
+  direction: horizontal
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+This RenderObject had the following descendants (showing up to depth 5):
+    child 1: RenderSemanticsGestureHandler#d0d09 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+      child: RenderPointerListener#71b88 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+        child: RenderDecoratedBox#f5ada NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+          child: RenderPadding#3d26b NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+            child: RenderFlex#82082 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+    child 2: RenderConstrainedBox#7a74f NEEDS-LAYOUT NEEDS-PAINT
+    child 3: RenderConstrainedBox#dc207 NEEDS-LAYOUT NEEDS-PAINT
+    child 4: RenderSemanticsAnnotations#c4377 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+      child: _RenderInputPadding#1c30c NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+        child: RenderConstrainedBox#ff495 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+          child: RenderPhysicalShape#25476 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+            child: RenderCustomPaint#a5834 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Another exception was thrown: RenderBox was not laid out: RenderFlex#fab34 relayoutBoundary=up14 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderPadding#f4721 relayoutBoundary=up13 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: _RenderSingleChildViewport#edb3a relayoutBoundary=up12 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderIgnorePointer#1d8ea relayoutBoundary=up11 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderSemanticsAnnotations#e456b relayoutBoundary=up10 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderPointerListener#50128 relayoutBoundary=up9 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderSemanticsGestureHandler#ee65f relayoutBoundary=up8 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderPointerListener#9a499 relayoutBoundary=up7 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: _RenderScrollSemantics#7fa9a relayoutBoundary=up6 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderCustomPaint#c715a relayoutBoundary=up5 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: _ImageFilterRenderObject#fce9b relayoutBoundary=up4 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderClipRect#2a52b relayoutBoundary=up3 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderConstrainedBox#202cd relayoutBoundary=up2 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: RenderFlex#9108e relayoutBoundary=up1 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+W/SQLiteLog(26415): (28) double-quoted string literal: ""
+Another exception was thrown: RenderBox was not laid out: _RenderSingleChildViewport#edb3a relayoutBoundary=up12 NEEDS-PAINT
+Another exception was thrown: RenderBox was not laid out: RenderConstrainedBox#202cd relayoutBoundary=up2 NEEDS-PAINT
+Another exception was thrown: RenderBox was not laid out: RenderFlex#9108e relayoutBoundary=up1 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE
+Another exception was thrown: RenderBox was not laid out: _RenderSingleChildViewport#edb3a relayoutBoundary=up12 NEEDS-PAINT
+W/SQLiteLog(26415): (28) double-quoted string literal: ""
+D/ProfileInstaller(26415): Installing profile for com.example.basic_app
