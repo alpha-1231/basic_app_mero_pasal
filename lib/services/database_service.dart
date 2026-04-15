@@ -28,7 +28,7 @@ class DatabaseService {
 
     return openDatabase(
       dbPath,
-      version: 1,
+      version: 2,
       onCreate: (db, version) async {
         await db.execute('''
           CREATE TABLE IF NOT EXISTS businesses (
@@ -49,6 +49,8 @@ class DatabaseService {
             website TEXT,
             description TEXT,
             tags TEXT,
+            photo_path TEXT,
+            password TEXT,
             created_at TEXT,
             updated_at TEXT,
             status INTEGER NOT NULL DEFAULT 1,
@@ -56,6 +58,13 @@ class DatabaseService {
             expiry_at TEXT
           )
         ''');
+      },
+      onUpgrade: (db, oldVersion, newVersion) async {
+        if (oldVersion < 2) {
+          // Add password and photo_path columns
+          await db.execute('ALTER TABLE businesses ADD COLUMN photo_path TEXT');
+          await db.execute('ALTER TABLE businesses ADD COLUMN password TEXT');
+        }
       },
     );
   }

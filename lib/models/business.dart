@@ -17,6 +17,8 @@ class Business {
   final String? website;
   final String? description;
   final String? tags;
+  final String? photoPath;
+  final String? password;
   final String? createdAt;
   final String? updatedAt;
   final int status;
@@ -65,6 +67,8 @@ class Business {
     this.website,
     this.description,
     this.tags,
+    this.photoPath,
+    this.password,
     this.createdAt,
     this.updatedAt,
     this.status = 1,
@@ -93,6 +97,8 @@ class Business {
       website: map['website'] as String?,
       description: map['description'] as String?,
       tags: map['tags'] as String?,
+      photoPath: map['photo_path'] as String? ?? map['photoPath'] as String?,
+      password: map['password'] as String?,
       createdAt: map['created_at'] as String? ?? map['createdAt'] as String?,
       updatedAt: map['updated_at'] as String? ?? map['updatedAt'] as String?,
       status: map['status'] as int? ?? 1,
@@ -121,6 +127,8 @@ class Business {
       'website': website,
       'description': description,
       'tags': tags,
+      'photo_path': photoPath,
+      'password': password,
       'created_at': createdAt,
       'updated_at': updatedAt,
       'status': status,
@@ -147,6 +155,8 @@ class Business {
     String? website,
     String? description,
     String? tags,
+    String? photoPath,
+    String? password,
     String? createdAt,
     String? updatedAt,
     int? status,
@@ -171,6 +181,8 @@ class Business {
       website: website ?? this.website,
       description: description ?? this.description,
       tags: tags ?? this.tags,
+      photoPath: photoPath ?? this.photoPath,
+      password: password ?? this.password,
       createdAt: createdAt ?? this.createdAt,
       updatedAt: updatedAt ?? this.updatedAt,
       status: status ?? this.status,
