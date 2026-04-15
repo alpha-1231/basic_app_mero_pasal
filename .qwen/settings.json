@@ -4,5 +4,34 @@
       "Bash(start *)"
     ]
   },
-  "$version": 3
+  "env": {
+    "OPENROUTER_API_KEY": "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"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "qwen/qwen3-coder",
+        "name": "Qwen 3 Coder (Free via OpenRouter)",
+        "envKey": "OPENROUTER_API_KEY",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "generationConfig": {
+          "timeout": 120000,
+          "maxRetries": 3,
+          "samplingParams": {
+            "temperature": 0.5,
+            "max_tokens": 4096
+          }
+        }
+      }
+    ]
+  },
+  "$version": 3,
+  "model": {
+    "name": "qwen/qwen3-coder"
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  }
 }

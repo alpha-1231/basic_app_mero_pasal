@@ -5,6 +5,10 @@ import 'screens/splash_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/sync_status_screen.dart';
 import 'screens/bookmarks_screen.dart';
+import 'screens/my_business_entry_screen.dart';
+import 'screens/business_login_screen.dart';
+import 'screens/business_dashboard_screen.dart';
+import 'screens/edit_business_screen.dart';
 import 'providers/bookmark_provider.dart';
 import 'theme/app_theme.dart';
 
@@ -122,6 +126,8 @@ class DukhesoApp extends StatelessWidget {
           '/home': (context) => const HomeScreen(),
           '/sync-status': (context) => const SyncStatusScreen(),
           '/bookmarks': (context) => const BookmarksScreen(),
+          '/my-business': (context) => const MyBusinessEntryScreen(),
+          '/business-login': (context) => const BusinessLoginScreen(),
         },
       ),
     );

@@ -250,6 +250,11 @@ class _HomeScreenState extends State<HomeScreen> {
                       ]),
                   const Spacer(),
                   IconButton(
+                      icon: const Icon(Icons.business_center_outlined,
+                          size: 20, color: AppColors.textPrimary),
+                      onPressed: () =>
+                          Navigator.pushNamed(context, '/my-business')),
+                  IconButton(
                       icon: const Icon(Icons.bookmark_border_rounded,
                           size: 20, color: AppColors.textPrimary),
                       onPressed: () =>
