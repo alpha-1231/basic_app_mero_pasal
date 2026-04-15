@@ -27,6 +27,7 @@ dependencies:
   url_launcher: ^6.2.5
   connectivity_plus: ^6.0.5
   lottie: ^3.1.2
+  image_picker: ^1.0.7
 
 dev_dependencies:
   flutter_test:
