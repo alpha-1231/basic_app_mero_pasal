@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:path_provider/path_provider.dart';
-import '../models/business.dart';
+// import '../models/business.dart';
 import 'database_service.dart';
 
 /// Result of an update operation
@@ -70,7 +70,8 @@ class BusinessManagementService {
       return UpdateResult(
           success: true, message: 'Password changed successfully!');
     } catch (e) {
-      return UpdateResult(success: false, message: 'Password change failed: $e');
+      return UpdateResult(
+          success: false, message: 'Password change failed: $e');
     }
   }
 
@@ -94,7 +95,7 @@ class BusinessManagementService {
       await File(imagePath).copy(proofFile.path);
       return proofFile.path;
     } catch (e) {
-      print('Error saving payment proof: $e');
+      // print('Error saving payment proof: $e');
       return null;
     }
   }
@@ -115,7 +116,8 @@ class BusinessManagementService {
       );
 
       if (proofPath == null) {
-        return UpdateResult(success: false, message: 'Failed to save payment proof');
+        return UpdateResult(
+            success: false, message: 'Failed to save payment proof');
       }
 
       final business = await _dbService.getBusinessById(businessId);

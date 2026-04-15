@@ -159,7 +159,8 @@ class BusinessDashboardScreen extends StatelessWidget {
             value ?? 'Not set',
             style: TextStyle(
               color: valueColor ?? AppColors.textPrimary,
-              fontWeight: valueColor != null ? FontWeight.w600 : FontWeight.normal,
+              fontWeight:
+                  valueColor != null ? FontWeight.w600 : FontWeight.normal,
               fontSize: 14,
             ),
           ),
